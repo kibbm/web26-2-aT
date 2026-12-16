@@ -1,98 +1,531 @@
 <!DOCTYPE html>
 <html lang="ko">
+
 <head>
     <meta charset="UTF-8">
-    
-    <title>Alegria의 홈페이지</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>웹 프로그래밍 과제 모음</title>
+
     <style>
-        a{text-decoration: none;}
+        /* 여백과 테두리를 요소 크기에 포함 */
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background-color: #f4f6fa;
+            color: #243047;
+            font-family: "맑은 고딕", sans-serif;
+            line-height: 1.6;
+        }
+
+        /* 내용을 가운데 배치 */
+        main {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 48px 20px;
+        }
+
+        header {
+            margin-bottom: 32px;
+        }
+
+        h1 {
+            margin: 0 0 8px;
+            font-size: 28px;
+        }
+
+        header p {
+            margin: 0;
+            color: #596579;
+        }
+
+        /* 주차별 과제 영역 */
+        section {
+            margin-bottom: 24px;
+            padding: 24px;
+            background-color: white;
+            border: 1px solid #dce2eb;
+            border-radius: 12px;
+        }
+
+        h2 {
+            margin: 0 0 16px;
+            font-size: 20px;
+        }
+
+        .week {
+            margin: 0 0 4px;
+            color: #345fc5;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        /* 과제 목록 */
+        ul {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+
+        li+li {
+            margin-top: 10px;
+        }
+
+        a {
+            display: block;
+            padding: 12px 16px;
+            border: 1px solid #e1e6ef;
+            border-radius: 8px;
+            color: #244fae;
+            text-decoration: none;
+            overflow-wrap: anywhere;
+        }
+
+        /* 마우스를 올리거나 키보드로 선택했을 때 */
+        a:hover,
+        a:focus-visible {
+            background-color: #eef3ff;
+            border-color: #345fc5;
+            text-decoration: underline;
+        }
+
+        a:focus-visible {
+            outline: 2px solid #345fc5;
+            outline-offset: 3px;
+        }
+
+        footer {
+            margin-top: 32px;
+            color: #596579;
+            font-size: 14px;
+            text-align: center;
+        }
+
+        /* 학생별 학습 기록 */
+        footer {
+            margin-top: 40px;
+            padding: 28px;
+            border: 1px solid #dce2eb;
+            border-top: 4px solid #345fc5;
+            border-radius: 16px;
+            background: linear-gradient(135deg, #ffffff, #eaf0ff);
+        }
+
+        .footer-label {
+            margin: 0 0 16px;
+            color: #345fc5;
+            font-size: 12px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        .footer-profile {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .footer-avatar {
+            display: grid;
+            place-items: center;
+            width: 56px;
+            height: 56px;
+            flex-shrink: 0;
+            border-radius: 16px;
+            background-color: #345fc5;
+            color: white;
+            font-size: 26px;
+            font-weight: bold;
+        }
+
+        .footer-name {
+            margin: 0;
+            font-size: 22px;
+            overflow-wrap: anywhere;
+        }
+
+        .footer-id {
+            margin: 4px 0 0;
+            color: #596579;
+            font-size: 14px;
+        }
+
+        .footer-message {
+            margin: 20px 0 0;
+            padding-top: 16px;
+            border-top: 1px solid #ccd7eb;
+            color: #596579;
+            font-size: 14px;
+        }
     </style>
 </head>
+
 <body>
-    Alegria의 홈페이지 오신 것을 환영합니다~^^<br>
-
-    <h2>Chapter3</h2>
-<a href="Chapter3/1text_header.html">1text_header.html</a><br>
-<a href="Chapter3/3text_content.html">3text_content.html</a><br>
-<a href="Chapter3/5_text_anchor.html">5text_anchor.html</a><br>
-<a href="Chapter3/10nested_list.html">10nested_list</a><br>
-<a href="Chapter3/11table_basic.html">11table_basic</a><br>
-<a href="Chapter3/12table_cell.html">12table_cell</a><br>
-<a href="Chapter3/13table_span.html">13table_span</a><br>
-<a href="Chapter3/14image_basic.html">14image_basic</a><br>
-
-<h2>Chapter4</h2>
-<a href="Chapter4/1form_basic.html">1form_basic</a><br>
-<a href="Chapter4/2note_formLabel.html">2note_form</a><br>
-<a href="Chapter4/4form_selectBasic.html">4form_selectBasic</a><br>
-<a href="Chapter4/8note_textarea.html">8note_textarea</a><br>
-<a href="Chapter4/9space_block.html">9space_block</a><br>
-<a href="Chapter4/12space_semanticLess.html">12space_semanticLess</a><br>
-<a href="Chapter4/13space_semantic.html">13space_semantic</a><br>
-
-<h2>Chapter5</h2>
-<a href="Chapter5/1selector_tagidclass.html">1selector_tagidclass</a>
-<a href="Chapter5/9attribute_basic.html">9attribute_basic</a><br>
-<a href="Chapter5/11desc_descendants.html">11desc_descendants</a><br>
-<a href="Chapter5/13desc_tableWithChildren.html">13desc_tableWithChildren</a><br>
-<a href="Chapter5/14etc_action.html">14etc_action</a><br>
-<a href="Chapter5/16etc_structure.html">16etc_structure</a><br>
-
-<a href="Chapter5/17etc_structureFalse.html">17etc_structureFalse</a><br>
-<a href="Chapter5/19CSS3Unit_base.html">19CSS3Unit_base</a><br>
-
-<h2>Chapter6</h2>
-<a href="Chapter_6/1_box_widthHeight.html">1_box_widthHeight</a><br>
-<a href="chapter_6/5border_basic.html">5border_basic</a><br>
-<a href="Chapter_6/8display_none.html">8display_none</a><br>
-<a href="chapter_6/12display_inlineWithMargin.html">12display_inlineWithMargin</a><br>
-<a href="Chapter_6/13display_inline-blockWithhMargin.html">13display_inline-blockWithhMargin</a><br>
-<a href="chapter_6/14background_image.html">14background_image</a><br>
-
-<a href="Chapter_6/19background_repeatNone.html">19background_repeatNone</a><br>
-<a href="chapter_6/24font_size.html">24font_size</a><br>
-<a href="Chapter_6/28font_styleWeight.html">28font_styleWeight</a><br>
-<a href="chapter_6/34position_absolute.html">34position_absolute</a><br>
-<a href="Chapter_6/37position_fomulaBasic.html">37position_fomulaBasic</a><br>
-<a href="chapter_6/43float_basic.html">43float_basic</a><br>
-<a href="chapter_6/48shadow_textShadow.html">48shadow_textShadow</a><br>
+    <!-- 메인 영역 -->
 
 
-<h2>Chapter7</h2>
-<a href="Chapter_7/1floatWithOverflow1.html">1_box_widthHeight</a><br>
-<a href="Chapter_7/2noteclear.html">2noteclear</a><br>
-<a href="Chapter_7/3marginWidth.html">3marginWidth</a><br>
-<a href="Chapter_7/4oneTrueLayout.html">4oneTrueLayout</a><br>
-<a href="Chapter_7/5note_flex.html">5note_flex</a><br>
-<a href="chapter_7/6absolutePosition.html">6absolutePosition</a><br>
-<a href="chapter_7/7absolutePosition_align.html">7absolutePosition_align</a><br>
-<a href="chapter_7/8fixedBar.html">8fixedBar</a><br>
-<a href="chapter_7/9ellipsis.html">9ellipsis</a><br>
+    <main>
+        <header>
+            <h1>웹 프로그래밍 과제 모음</h1>
+            <p>주차별로 학습한 내용과 실습 결과를 정리합니다.</p>
+        </header>
+
+        <!-- 학생 과제 Link-->
+        <section>
+            <p class="week">2026-2 Web Programming과제 확인</p>
+
+            <ul>
+                <li>
+                    <a href="0_github_class_site/index.html">A반, B반, C반 과제</a>
+                </li>
+            </ul>
+        </section>
+
+        <!-- 1주차 과제 -->
+        <section>
+            <p class="week">WEEK 01</p>
+            <h2>1주차 과제</h2>
+
+            <ul>
+                <li><a href="chapter_1/1_Lecture]web_front_ot_security_slides_v9.html">OT 교안</a></li>
+                <li><a href="chapter_1/sample]ppt2Slide.html">슬라이드 만들기</a></li>
+                
+                <li>
+                    <a href="0_Browser_Knows_Me_Ver1-Ver3/START_HERE.html">* Browser_Knows_Me 교안</a>
+                    <ol>
+                        <li><a href="0_Browser_Knows_Me_Ver1-Ver3/complete/ver1/index.html">Ver1</a></li>
+                        <li><a href="0_Browser_Knows_Me_Ver1-Ver3/complete/ver2/index.html">Ver2</a></li>
+                        <li><a href="0_Browser_Knows_Me_Ver1-Ver3/complete/ver3/index.html">Ver3</a></li>
+                    </ol>
+                </li>
+            
+
+                <li>책 관리 App
+                    <ol>
+                        <li><a href="0_bookApp/index.html">bookApp</a></li>
+                        <li><a href="0_book-ledger-65plus/index.html">bookApp의 65세 이상 고령화 버전</a></li>
+                    </ol>
+                </li>
+
+                <li>게임 만들기
+                    <ol>
+                        <li><a href="chapter_1/game/flappy-game.html">flappy-3d게임</a></li>
+                        <!-- <li><a href="chapter_1/game/3d-game.html">3d게임</a></li> -->
+                        <li><a href="0_Avatar2D_ThreeJS_Local/index.html">아바타 게임</a></li>
+                    </ol>
+                </li>
+
+            </ul>
+        </section>
+
+        <!-- 2주차 과제 -->
+        <section>
+            <p class="week">WEEK 02-HTML Basics</p>
+            <h2>2주차 과제</h2>
+
+            <ul>
+                <li>
+                    <a href="chapter_2/주석.html">1. 주석 연습</a>
+                </li>
+                <li>
+                    <a href="chapter_2/HTMLPage.html">2. HTML 페이지</a>
+                </li>
+                <li>
+                    <a href="chapter_2/HTMLPageWithStyle.html">3. HTMLPageWithStyle.html</a>
+                </li>
+                <li>
+                    <a href="chapter_2/HTMLPageWithLink.html">4. HTMLPageWithLink.html</a>
+                </li>
+                <li>
+                    <a href="chapter_2/HTMLPageWithScript.html">5. HTMLPageWithScript.html</a>
+                </li>
+                <li>
+                    <a href="chapter_2/HTMLPageWithOuterScript.html">6. HTMLPageWithOuterScript.html</a>
+                </li>
+                <li>
+                    <a href="chapter_2/note_HTMLPageWithError.html">7. note_HTMLPageWithError.html</a>
+            </ul>
+        </section>
+
+        <!-- 3주차 과제 -->
+        <section>
+            <p class="week">WEEK 3-HTML Basic Page</p>
+            <h2>3주차 과제</h2>
+
+            <ul>
+                <li> <a href="chapter_3/1text_header.html">1. text_header</a> </li>
+                <li><a href="chapter_3/2text_paragraph.html">2. text_paragraph</a></li>
+                <li>
+                    <a href="chapter_3/3text_content.html">3. text_content</a>
+                </li>
+                <li>
+                    <a href="chapter_3/4note_textWithNbspSpace.html">4. text_textWithNbspSpace</a>
+                </li>
+                <li> <a href="chapter_3/5text_anchor.html">5text_anchor</a> </li>
+                <li> <a href="chapter_3/6text_anchorInner.html">6text_anchorInner</a> </li>
+                <li> <a href="chapter_3/7text_font.html">7text_font</a> </li>
+                <li> <a href="chapter_3/8list_unordered.html">8list_unordered</a> </li>
+
+                <li> <a href="chapter_3/10nested_list.html">10nested_list</a> </li>
+                <li> <a href="chapter_3/11table_basic.html">11table_basic</a> </li>
+                <li> <a href="chapter_3/12table_cell.html">12table_cell</a> </li>
+                <li> <a href="chapter_3/13table_span.html">13table_span</a> </li>
+                <li> <a href="chapter_3/14image_basic.html">14image_basic</a> </li>
+                <li> <a href="chapter_3/15audio_basic.html">15audio_basic</a> </li>
+            </ul>
+        </section>
+
+        <section>
+            <p class="week">WEEK 4</p>
+            <h2>4주차 과제</h2>
+            <ul>
+                <li> <a href="chapter_4/1form_basic.html">1form_basic</a> </li>
+                <li> <a href="chapter_4/2note_formLabel.html">2note_formLabel.html</a></li>
+                <li> <a href="chapter_4/4form_selectMulti copy.html">4form_selectMulti copy</a> </li>
+                <li> <a href="chapter_4/7form_group.html">7form_group</a></li>
+                <li> <a href="chapter_4/8note_textarea.html">8note_textarea</a> </li>
+                <li> <a href="chapter_4/9space_block.html">9space_block</a></li>
+                <li> <a href="chapter_4/12space_semanticLess.html">12space_semanticLess</a> </li>
+                <li> <a href="chapter_4/13space_semantic.html">13space_semantic</a></li>
+                <li> <a href="chapter_4/finalEx.html">종합예제-블로그 레이아웃 구성</a></li>
+            </ul>
+        </section>
+
+        <section>
+            <p class="week">WEEK 5</p>
+            <h2>5주차 과제</h2>
+            <ul>
+                <li> <a href="chapter_5/1selector_basic.html">1form_basic</a> </li>
+                <li> <a href="chapter_5/2selector_wildcard.html">2selector_wildcard</a></li>
+                <li> <a href="chapter_5/3selector_tag.html">3selector_tag</a> </li>
+                <li> <a href="chapter_5/4selector_id.html">4selector_id</a></li>
+                <li> <a href="chapter_5/5note_idDuplication.html">5note_idDuplication</a> </li>
+                <li> <a href="chapter_5/6selector_class.html">6selector_class</a></li>
+                <li> <a href="chapter_5/7selector_multiClass.html">7selector_multiClass</a> </li>
+                <li> <a href="chapter_5/8note_tagWithClass.html">8note_tagWithClass</a></li>
+                <li> <a href="chapter_5/9attribute_basic.html">9attribute_basic</a> </li>
+                <li> <a href="chapter_5/10desc_basic.html">10desc_basic</a></li>
+                <li> <a href="chapter_5/11desc_descendants.html">11desc_descendants</a> </li>
+                <li> <a href="chapter_5/12desc_children.html">12desc_children</a></li>
+                <li> <a href="chapter_5/13desc_tableWithChildren.html">13desc_tableWithChildren</a> </li>
+                <li> <a href="chapter_5/14etc_action.html">14etc_action</a></li>
+                <li> <a href="chapter_5/15etc_state.html">15etc_state</a> </li>
+                <li> <a href="chapter_5/16etc_structure.html">16etc_structure</a></li>
+
+                <li> <a href="chapter_5/17etc_structureFalse.html">17etc_structureFalse</a> </li>
+                <li> <a href="chapter_5/19CSS3Unit_basic.html">19CSS3Unit_basic</a></li>
+                <li> <a href="chapter_5/22color.html">22color</a> </li>
+                <li> <a href="chapter_5/23CSS3Unit_url.html">23CSS3Unit_url</a></li>
+            </ul>
+        </section>
+
+        <section>
+            <p class="week">WEEK 6</p>
+            <h2>6주차 과제</h2>
+            <ul>
+                <li> <a href="chapter_6/1_box_widthHeight.html">1_box_widthHeight</a> </li>
+                <li> <a href="chapter_6/5border_basic.html">5border_basic</a></li>
+                <li> <a href="chapter_6/8display_none.html">8display_none</a> </li>
+                <li> <a href="chapter_6/12display_inlineWithMargin.html">12display_inlineWithMargin</a></li>
+                <li> <a href="chapter_6/13display_inline-blockWithhMargin.html">13display_inline-blockWithhMargin</a>
+                </li>
+
+                <li> <a href="chapter_6/14background_image.html">14background_image</a> </li>
+                <li> <a href="chapter_6/19background_repeatNone.html">19background_repeatNone</a></li>
+                <li> <a href="chapter_6/24font_size.html">24font_size</a> </li>
+                <li> <a href="chapter_6/28font_styleWeight.html">28font_styleWeight</a></li>
+                <li> <a href="chapter_6/34position_absolute.html">34position_absolute</a> </li>
+
+                <li> <a href="chapter_6/43float_basic.html">43float_basic</a> </li>
+                <li> <a href="chapter_6/48shadow_textShadow.html">48shadow_textShadow</a></li>
+            </ul>
+        </section>
+
+        <section>
+            <p class="week">WEEK 8</p>
+            <h2>7주차 과제</h2>
+            <ul>
+                <li> <a href="chapter_7/1floatWithOverflow1.html">1floatWithOverflow1</a> </li>
+                <li> <a href="chapter_7/2noteclear.html">2noteclear</a> </li>
+                <li> <a href="chapter_7/3marginWidth.html">3marginWidth</a> </li>
+                <li> <a href="chapter_7/4oneTrueLayout.html">4oneTrueLayout</a> </li>
+                <li> <a href="chapter_7/5note_flex.html">5note_flex</a> </li>
+                <li> <a href="chapter_7/6absolutePosition.html">6absolutePosition</a> </li>
+                <li> <a href="chapter_7/7absolutePosition_align.html">7absolutePosition_align</a> </li>
+                <li> <a href="chapter_7/8fixedBar.html">8fixedBar</a></li>
+                <li> <a href="chapter_7/9ellipsis.html">9ellipsis</a></li>
+            </ul>
+        </section>
+
+        <section>
+            <p class="week">WEEK 9</p>
+            <h2>8주차 과제</h2>
+            <ul>
+                <li> <a href="chapter_8/1without_meta.html">1without_meta</a> </li>
+                <li> <a href="chapter_8/2with_meta.html">2with_meta</a> </li>
+                <li> <a href="chapter_8/2_1note_meta.html">2_1note_meta</a> </li>
+                <li> <a href="chapter_8/3at_media_rule.html">3at_media_rule</a> </li>
+                <li> <a href="chapter_8/4media_attribute.html">4media_attribute</a> </li>
+                <li> <a href="chapter_8/7media_feature.html">7media_feature</a> </li>
+                <li> <a href="chapter_8/8orientation.html">8orientation</a> </li>
+                <li> <a href="chapter_8/9pattern1.html">9pattern1</a> </li>
+                <li> <a href="chapter_8/10pattern2.html">10pattern2</a> </li>
+                <li> <a href="chapter_8/11pattern3.html">11pattern3</a> </li>
+                <li> <a href="chapter_8/12pattern4.html">12pattern4</a> </li>
+            </ul>
+        </section>
 
 
-<h2>Chapter8</h2>
-    <a href="chapter_8/1without_meta.html">1without_meta</a><br>
-    <a href="chapter_8/2with_meta.html">2with_meta</a>
-    <a href="chapter_8/2_1note_meta.html">2_1note_meta</a><br>
-    <a href="chapter_8/3at_media_rule.html">3at_media_rule</a><br>
-    <a href="chapter_8/4media_attribute.html">4media_attribute</a><br>
-    <a href="chapter_8/7media_feature.html">7media_feature</a><br>
-    <a href="chapter_8/8orientation.html">8orientation</a><br>
-    <a href="chapter_8/9pattern1.html">9pattern1</a><br>
-    <a href="chapter_8/10pattern2.html">10pattern2</a><br>
-    <a href="chapter_8/11pattern3.html">11pattern3</a><br>
-    <a href="chapter_8/12pattern4.html">12pattern4</a><br>
+        <section>
+            <p class="week">WEEK 9</p>
+            <h2>9주차 과제</h2>
+            <ul>
+                <li> <a href="chapter_9/1output_alert.html">1output_alert</a> </li>
+                <li> <a href="chapter_9/2HTMLPage.html">2HTMLPage</a> </li>
+                <li> <a href="chapter_9/3variable_use.html">3variable_use</a> </li>
+                <li> <a href="chapter_9/4output_alert.html">4output_alert</a> </li>
+                <li> <a href="chapter_9/5condition_getDate.html">5condition_getDate</a> </li>
+                <li> <a href="chapter_9/6condition_date.html">6condition_date</a> </li>
+                <li> <a href="chapter_9/7condition_else.html">7condition_else</a> </li>
+                <li> <a href="chapter_9/8condition_duplication.html">8condition_duplication</a> </li>
+                <li> <a href="chapter_9/9condition_ifelseif.html">9condition_ifelseif</a> </li>
+                <li> <a href="chapter_9/10note_logic.html">10note_logic</a> </li>
+                <li> <a href="chapter_9/11array_basic.html">11array_basic</a> </li>
+                <li> <a href="chapter_9/12array_index.html">12array_index</a> </li>
+                <li> <a href="chapter_9/13note_arrayLength.html">13note_arrayLength</a> </li>
+                <li> <a href="chapter_9/14loop_while.html">14loop_while</a> </li>
+                <li> <a href="chapter_9/15loop_for.html">15loop_for</a> </li>
+                <li> <a
+                        href="chapter_9/16note_changeConditionFromOuterSpace.html">16note_changeConditionFromOuterSpace</a>
+                </li>
+                <li> <a href="chapter_9/17loop_forSum.html">17loop_forSum</a> </li>
+                <li> <a href="chapter_9/18function_noname.html">18function_noname</a> </li>
+                <li> <a href="chapter_9/19function_name.html">19function_name</a> </li>
+                <li> <a href="chapter_9/20function_priorityBetweenNoname.html">20function_priorityBetweenNoname</a>
+                </li>
+                <li> <a href="chapter_9/21function_priority.html">21function_priority</a> </li>
+                <li> <a href="chapter_9/22function_return.html">22function_return</a> </li>
+                <li> <a href="chapter_9/23function_callback.html">23function_callback</a> </li>
+                <li> <a href="chapter_9/24function_nonamecallback.html">24function_nonamecallback</a> </li>
+                <li> <a href="chapter_9/25object_create.html">25object_create</a> </li>
+                <li> <a href="chapter_9/26note_objectWithoutIdentifier.html">26note_objectWithoutIdentifier</a> </li>
+                <li> <a href="chapter_9/27object_withForIn.html">27object_withForIn</a> </li>
+                <li> <a href="chapter_9/28object_this.html">28object_this</a> </li>
+            </ul>
+        </section>
+
+        <section>
+            <p class="week">WEEK 10</p>
+            <h2>10주차 과제</h2>
+            <ul>
+                <li> <a href="chapter_10/1dom_basic.html">1dom_basic</a> </li>
+                <li> <a href="chapter_10/2dom_fault.html">2dom_fault</a> </li>
+                <li> <a href="chapter_10/3dom_correct.html">3dom_correct</a> </li>
+                <li> <a href="chapter_10/4note_scriptFirst.html">4note_scriptFirst</a> </li>
+                <li> <a href="chapter_10/5dom_event.html">5dom_event</a> </li>
+                <li> <a href="chapter_10/6select_id.html">6select_id</a> </li>
+                <li> <a href="chapter_10/7select_query.html">7select_query</a> </li>
+                <li> <a href="chapter_10/8select_all.html">8select_all</a> </li>
+                <li> <a href="chapter_10/9control_text.html">9control_text</a> </li>
+                <li> <a href="chapter_10/10control_style.html">10control_style</a> </li>
+                <li> <a href="chapter_10/11control_attribute.html">11control_attribute</a> </li>
+                <li> <a href="chapter_10/12control_body.html">12control_body</a> </li>
+                <li> <a href="chapter_10/13dom_clock.html">13dom_clock</a> </li>
+                <li> <a href="chapter_10/14event_inline.html">14event_inline</a> </li>
+                <li> <a href="chapter_10/15event_inlineWithScript.html">15event_inlineWithScript</a> </li>
+                <li> <a href="chapter_10/16event_tradition.html">16event_tradition</a> </li>
+                <li> <a href="chapter_10/17note_eventOrigin.html">17note_eventOrigin</a> </li>
+                <li> <a href="chapter_10/18event_object.html">18event_object</a> </li>
+                <li> <a href="chapter_10/19event_default.html">19event_default</a> </li>
+            </ul>
+        </section>
+
+        <section>
+            <p class="week">WEEK 11</p>
+            <h2>11주차 과제</h2>
+            <ul>
+                <li> <a href="chapter_11/1jquery_basic.html">1jquery_basic</a> </li>
+                <li> <a href="chapter_11/2jquery_select.html">2jquery_select</a> </li>
+                <li> <a href="chapter_11/3jqControl_attrGet.html">3jqControl_attrGet</a> </li>
+                <li> <a href="chapter_11/4jqControl_attrSetBasic.html">4jqControl_attrSetBasic</a> </li>
+                <li> <a href="chapter_11/5jqControl_attrSetObject.html">5jqControl_attrSetObject</a> </li>
+                <li> <a href="chapter_11/6jqControl_attrSetFunction.html">6jqControl_attrSetFunction</a> </li>
+                <li> <a href="chapter_11/7note_chain.html">7note_chain</a> </li>
+                <li> <a href="chapter_11/8jqControl_styleSetBasic.html">8jqControl_styleSetBasic</a> </li>
+                <li> <a href="chapter_11/9jqControl_styleSetObject.html">9jqControl_styleSetObject</a> </li>
+                <li> <a href="chapter_11/10jqControl_styleSetFunction.html">10jqControl_styleSetFunction</a> </li>
+                <li> <a href="chapter_11/11jqControl_textHtmlSet.html">11jqControl_textHtmlSet</a> </li>
+                <li> <a href="chapter_11/12jqControl_textHtmlGet.html">12jqControl_textHtmlGet</a> </li>
+                <li> <a href="chapter_11/13jqControl_classSet.html">13jqControl_classSet</a> </li>
+                <li> <a href="chapter_11/14jqEvent_click.html">14jqEvent_click</a> </li>
+                <li> <a href="chapter_11/15jqEvent_hover.html">15jqEvent_hover</a> </li>
+                <li> <a href="chapter_11/16jqEvent_on.html">16jqEvent_on</a> </li>
+                <li> <a href="chapter_11/17jqEvent_withObject.html">17jqEvent_withObject</a> </li>
+                <li> <a href="chapter_11/18jqEvent_preventDefault.html">18jqEvent_preventDefault</a> </li>
+                <li> <a href="chapter_11/19note_validate.html">19note_validate</a> </li>
+                <li> <a href="chapter_11/20jqAnimate_fade.html">20jqAnimate_fade</a> </li>
+                <li> <a href="chapter_11/21jqAnimate_animate.html">21jqAnimate_animate</a> </li>
+                <li> <a href="chapter_11/22note_animateWithChain.html">22note_animateWithChain</a> </li>
+                <li> <a href="chapter_11/23note_animateWithRelative.html">23note_animateWithRelative</a> </li>
+                <li> <a href="chapter_11/24jqAnimate_stop.html">24jqAnimate_stop</a> </li>
+            </ul>
+        </section>
+
+               <!-- <section>
+            <p class="week">WEEK 12 jQuery교안</p>
+            <h2>jQuery+프롬프트로 사이트 만들기</h2>
+            <ul>
+                <li> <a href="1_jquery_10_lessons/jquery_10_lessons.html">1_jQuery 예제10</a> </li>
+                <li> <a href="1_jQuery+AI_경복궁/경복궁_jQueryMobile_3단계_강의교안.html">2_경복궁</a> 
+                    <ol>
+                        <li><a href="1_jQuery+AI_경복궁/경복궁앱/index5.html">최종Sample</a></li>
+                    </ol>
+                </li>
+                <li> <a href="1_jQuery_도서관리_실습/jQuery_도서관리앱_프롬프트활용_8단계_강의교안.html">3_도서관리앱</a> 
+                    <ol>
+                        <li><a href="1_jQuery_도서관리_실습/jQuery_도서관리앱_최종완성_단일HTML.html">최종Sample</a></li>
+                    </ol>
+                </li>
+
+            </ul>
+        </section>-->
+
+        <section>
+            <p class="week">종합예제</p>
+            <h2>블로그 만들기</h2>
+            <ul>
+                <li> <a href="hw_ExamplePreview/HTML.html">1.블로그 html</a> </li>
+                <li> <a href="hw_ExamplePreview/CSS+HTML.html">2.블로그 css</a> </li>
+                <li> <a href="hw_ExamplePreview/js+CSS+HTML.html">3.블로그 js</a> </li>
+                <li> <a href="hw_extends/game-recommendation-board.html">창작과제-게임추천</a></li>
+            </ul>
+        </section>
 
 
 
-    <h2>블로그 만들기</h2>
-    <a href="hw_ExamplePreview/HTML.html">1.블로그 html</a>
-    <a href="hw_ExamplePreview/CSS+HTML.html">2.블로그 css</a>
-    <a href="hw_ExamplePreview/js+CSS+HTML.html">3.블로그 js</a>
 
 
-<!-- <h2>과제</h2>
-html
-css3 -->
+        <footer>
+            <p class="footer-label">MY LEARNING PORTFOLIO</p>
+
+            <div class="footer-profile">
+                <!-- 학생 이름의 첫 글자 -->
+                <span class="footer-avatar" aria-hidden="true">A</span>
+
+                <div>
+                    <h2 class="footer-name">Alegria</h2>
+                    <p class="footer-id">학번 · 2021123456</p>
+                </div>
+            </div>
+
+            <!-- 학생마다 자신만의 학습 목표로 변경 -->
+            <p class="footer-message">
+                직접 작성한 코드를 스스로 설명할 수 있도록 배우겠습니다.
+            </p>
+        </footer>
+    </main>
 </body>
+
 </html>
